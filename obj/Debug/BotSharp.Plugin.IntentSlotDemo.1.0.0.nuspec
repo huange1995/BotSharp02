@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>BotSharp.Plugin.IntentSlotDemo</id>
+    <version>1.0.0</version>
+    <authors>Your Name</authors>
+    <projectUrl>https://github.com/your-repo/botsharp-intent-slot-demo</projectUrl>
+    <description>Intent Recognition and Slot Filling Demo for BotSharp Framework</description>
+    <tags>botsharp ai chatbot intent slot-filling nlp</tags>
+    <repository url="https://github.com/your-repo/botsharp-intent-slot-demo" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="BotSharp.Abstraction" version="2.0.0" exclude="Build,Analyzers" />
+        <dependency id="BotSharp.Core" version="2.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Caching.Memory" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.DependencyInjection" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Hosting" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Console" version="8.0.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="D:\workplace\Ai\BotSharp2\src\Plugins\BotSharp.Plugin.IntentSlotDemo\bin\Debug\net8.0\BotSharp.Plugin.IntentSlotDemo.runtimeconfig.json" target="lib\net8.0\BotSharp.Plugin.IntentSlotDemo.runtimeconfig.json" />
+    <file src="D:\workplace\Ai\BotSharp2\src\Plugins\BotSharp.Plugin.IntentSlotDemo\bin\Debug\net8.0\BotSharp.Plugin.IntentSlotDemo.dll" target="lib\net8.0\BotSharp.Plugin.IntentSlotDemo.dll" />
+    <file src="D:\workplace\Ai\BotSharp2\src\Plugins\BotSharp.Plugin.IntentSlotDemo\README.md" target="\README.md" />
+  </files>
+</package>
